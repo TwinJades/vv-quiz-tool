@@ -2,6 +2,7 @@
   "name": "vv-quiz-tool",
   "version": "1.2.0",
   "description": "Local-first automatic quiz browser extension with structured solving and verified execution.",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.19.0",
